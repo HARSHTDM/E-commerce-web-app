@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>e-commerce</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body class=" font-sans">
+  <div class="container mx-auto p-6">
+    
+    <!-- Products Section -->
+    <h1 class="text-3xl font-bold mb-6 text-gray-800">Products</h1>
+    <div id="product-list" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+      <!-- Product cards will be dynamically added here -->
+    </div>
+
+    <!-- Shopping Cart -->
+    <h2 class="text-2xl font-semibold mt-10 mb-4 text-gray-800">Shopping Cart</h2>
+    <div id="cart-items" class="space-y-4 bg-white shadow-md rounded-2xl p-6">
+      <p id="empty-cart" class="text-gray-500 text-center">Your cart is empty</p>
+    </div>
+
+    <!-- Cart Total -->
+    <div id="cart-total" class="hidden mt-6 bg-white shadow-md rounded-2xl p-6 justify-between items-center">
+      <p class="text-lg font-semibold">Total: <span id="total-price" class="text-green-600">$0.00</span></p>
+      <button id="checkout-btn" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-5 py-2 rounded-lg transition">
+        Checkout
+      </button>
+    </div>
+  </div>
+</body>
+<script src="script.js"></script>
+</html>
